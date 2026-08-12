@@ -21,30 +21,7 @@ The Walmart Inventory and Workforce Management System consists of:
 - CRUD operations
 - Authentication and authorization
 - REST API integration
-
-## Project Architecture
-
-walmart-inventory-workforce-management/
-│
-├── backend/
-│   ├── src/
-│   │   ├── config/
-│   │   ├── controllers/
-│   │   ├── models/
-│   │   ├── routes/
-│   │   └── ...
-│   ├── .env
-│   ├── package.json
-│   └── server.js
-│
-├── frontend/
-│   ├── src/
-│   ├── public/
-│   ├── package.json
-│   └── ...
-│
-└── README.md
-
+- 
 ## Backend
 
 The backend provides RESTful APIs for managing inventory, workforce, products, employees, stores, and orders.
@@ -76,25 +53,16 @@ The backend provides RESTful APIs for managing inventory, workforce, products, e
 Navigate to the backend directory:
 
 ```
-```
-
-```
 cd backend
 ```
 
 Install dependencies:
 
 ```
-```
-
-```
 npm install
 ```
 
 Create a `.env` file:
-
-```
-```
 
 ```
 PORT=3000
@@ -108,16 +76,10 @@ CLOUDINARY_API_SECRET=your_cloudinary_api_secret
 Start the backend server:
 
 ```
-```
-
-```
 npm start
 ```
 
 For development:
-
-```
-```
 
 ```
 npm run dev
@@ -146,25 +108,16 @@ The frontend provides the user interface for interacting with the inventory and 
 Navigate to the frontend directory:
 
 ```
-```
-
-```
 cd frontend
 ```
 
 Install dependencies:
 
 ```
-```
-
-```
 npm install
 ```
 
 Start the development server:
-
-```
-```
 
 ```
 npm start
@@ -175,35 +128,14 @@ npm start
 Configure the backend API URL in the frontend environment:
 
 ```
-```
-
-```
 REACT_APP_API_URL=http://localhost:3000/api
 ```
-
-## Database
-
-The application uses MongoDB for persistent data storage.
-
-Default local MongoDB connection:
-
-```
-```
-
-```
-mongodb://127.0.0.1:27017/inventory_workforce_management
-```
-
-You can also use MongoDB Atlas by replacing the `MONGODB_URI` value.
 
 ## Environment Variables
 
 Do not commit `.env` files or sensitive credentials to GitHub.
 
 Add the following to `.gitignore`:
-
-```
-```
 
 ```
 .env
@@ -219,9 +151,6 @@ build/
 ### 1. Clone the Repository
 
 ```
-```
-
-```
 git clone <your-repository-url>
 ```
 
@@ -230,9 +159,6 @@ git clone <your-repository-url>
 Make sure MongoDB is running.
 
 ### 3. Start the Backend
-
-```
-```
 
 ```
 cd backend
@@ -245,30 +171,9 @@ npm start
 Open another terminal:
 
 ```
-```
-
-```
 cd frontend
 npm install
 npm start
-```
-
-## Application Flow
-
-```
-```
-
-```
-Frontend
-   │
-   │ REST API
-   ▼
-Backend
-Node.js + Express.js
-   │
-   │ Mongoose
-   ▼
-MongoDB
 ```
 
 ## Security
